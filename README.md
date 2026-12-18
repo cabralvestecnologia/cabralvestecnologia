@@ -18,6 +18,16 @@ PHP · Laravel · MySQL · JavaScript · HTML/CSS · Vite · APIs REST · VPS/Li
 - **Clínica Estética ERP**: gestão completa para clínicas
 - **Catálogo EIVV**: catálogo digital em produção
 
+### 🎓 Formação
+- Pós-graduação em Engenharia de Software — Faculdade Metropolitana (cursando)
+- Análise e Desenvolvimento de Sistemas — UniFatecie (concluído)
+- Marketing Digital — Multivix (concluído)
+- Gestão de Segurança Pública e Privada — Arquitempos (concluído)
+
+### 💼 Experiência
+- 2,5 anos em suporte a usuários e ao sistema hospitalar MV Soul — Hospital HEJA, Jaraguá-GO
+- Projetos práticos de sistemas e sites, alguns finalizados e outros em andamento
+
 ### 📫 Contato
 🌐 [cabralvestecnologia.com.br](https://cabralvestecnologia.com.br) · 📷 [@cabralves_tecnologia](https://instagram.com/cabralves_tecnologia)
 
